@@ -125,32 +125,30 @@ Dashboard Screenshots
 
 2. Inventory Analysis
 
-"Inventory Analysis" (Screenshots/02_%20Inventory%20Analysis.png)
-
+![Inventory Analysis](./Screenshots/02_%20Inventory%20Analysis.png)
 3. Purchasing Analysis
 
-"Purchase Analysis" (Screenshots/03_%20Purchase%20Analysis.png)
-
+![Purchasing Analysis](./Screenshots/03_%20Purchase%20Analysis.png)
 4. Sales and Profitability
 
-"Sales and Profitability" (Screenshots/04_%20Sales%20and%20Profitability%20.png)
+![Sales and Profitability](./Screenshots/04_%20Sales%20and%20Profitability%20.png))
 
 5. Management Action Plan
 
-"Management Action Plan" (Screenshots/05_Management%20Action%20Plan.png)
+![Management Action Plan](./Screenshots/05_Management%20Action%20Plan.png)
 
 Power BI Technical Evidence
 
 Data Model
 
-"Power BI Data Model" (Screenshots/06_Power%20BI%20Data%20Model.png)
+![Power BI Data Model](./Screenshots/06_Power%20BI%20Data%20Model.png)
 
 DAX Calculations
 
-"DAX Calculation 1" (Screenshots/01_Dax.png)
+![DAX Calculation 1](./Screenshots/01_Dax.png)
 
-"DAX Calculation 2" (Screenshots/02_Dax.png)
+![DAX Calculation 2](./Screenshots/02_Dax.png)
 
-"DAX Calculation 3" (Screenshots/03_Dax.png)
+![DAX Calculation 3](./Screenshots/03_Dax.png)
 
-"DAX Calculation 4" (Screenshots/04_Dax.png)
+![DAX Calculation 4](./Screenshots/04_Dax.png)
