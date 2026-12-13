@@ -117,17 +117,40 @@ Power BI Report Screenshots
 
 The following screenshots provide an overview of the analysis and management reports developed for this project.
 
-Report Page| Screenshot
-Management Overview| "View Screenshot" (Screenshots/01_ Management Overview.png)
-Inventory Analysis| "View Screenshot" (Screenshots/02_ Inventory Analysis.png)
-Purchasing Analysis| "View Screenshot" (Screenshots/03_ Purchase Analysis.png)
-Sales and Profitability| "View Screenshot" (Screenshots/04-Sales-and-Profitability.png)
-Management Action Plan| "View Screenshot" (Screenshots/05-Management-Action-Plan.png)
+Dashboard Screenshots
 
-Technical Evidence
+1. Management Overview
 
-- "Power BI Data Model" (Screenshots/06-Power-BI-Data-Model.png)
-- "Stock Coverage DAX" (Screenshots/DAX-01-Stock-Coverage.png)
-- "Expired Stock Value DAX" (Screenshots/DAX-02-Expired-Stock-Value.png)
-- "Purchase Sell-Through DAX" (Screenshots/DAX-03-Purchase-Sell-Through.png)
-- "Other DAX Calculation" (Screenshots/DAX-04-Other-Calculation.png)
+"Management Overview" (Screenshots/01_%20Management%20Overview.png)
+
+2. Inventory Analysis
+
+"Inventory Analysis" (Screenshots/02_%20Inventory%20Analysis.png)
+
+3. Purchasing Analysis
+
+"Purchase Analysis" (Screenshots/03_%20Purchase%20Analysis.png)
+
+4. Sales and Profitability
+
+"Sales and Profitability" (Screenshots/04_%20Sales%20and%20Profitability%20.png)
+
+5. Management Action Plan
+
+"Management Action Plan" (Screenshots/05_Management%20Action%20Plan.png)
+
+Power BI Technical Evidence
+
+Data Model
+
+"Power BI Data Model" (Screenshots/06_Power%20BI%20Data%20Model.png)
+
+DAX Calculations
+
+"DAX Calculation 1" (Screenshots/01_Dax.png)
+
+"DAX Calculation 2" (Screenshots/02_Dax.png)
+
+"DAX Calculation 3" (Screenshots/03_Dax.png)
+
+"DAX Calculation 4" (Screenshots/04_Dax.png)
