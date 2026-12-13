@@ -112,3 +112,22 @@ Conclusion
 This project demonstrates how Excel and Power BI can be used together to organise business records, investigate inventory and sales performance, identify potential risks and communicate practical recommendations to management.
 
 The focus is on turning business data into information that can support better decisions.
+
+Power BI Report Screenshots
+
+The following screenshots provide an overview of the analysis and management reports developed for this project.
+
+Report Page| Screenshot
+Management Overview| "View Screenshot" (Screenshots/01-Management-Overview.png)
+Inventory Analysis| "View Screenshot" (Screenshots/02-Inventory-Analysis.png)
+Purchasing Analysis| "View Screenshot" (Screenshots/03-Purchasing-Analysis.png)
+Sales and Profitability| "View Screenshot" (Screenshots/04-Sales-and-Profitability.png)
+Management Action Plan| "View Screenshot" (Screenshots/05-Management-Action-Plan.png)
+
+Technical Evidence
+
+- "Power BI Data Model" (Screenshots/06-Power-BI-Data-Model.png)
+- "Stock Coverage DAX" (Screenshots/DAX-01-Stock-Coverage.png)
+- "Expired Stock Value DAX" (Screenshots/DAX-02-Expired-Stock-Value.png)
+- "Purchase Sell-Through DAX" (Screenshots/DAX-03-Purchase-Sell-Through.png)
+- "Other DAX Calculation" (Screenshots/DAX-04-Other-Calculation.png)
