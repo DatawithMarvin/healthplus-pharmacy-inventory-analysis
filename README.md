@@ -121,7 +121,7 @@ Dashboard Screenshots
 
 1. Management Overview
 
-"Management Overview" (Screenshots/01_%20Management%20Overview.png)
+![Management Overview](./Screenshots/01_%20Management%20Overview.png)
 
 2. Inventory Analysis
 
