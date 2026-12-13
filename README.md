@@ -113,8 +113,6 @@ This project demonstrates how Excel and Power BI can be used together to organis
 
 The focus is on turning business data into information that can support better decisions.
 
-Power BI Report Screenshots
-
 The following screenshots provide an overview of the analysis and management reports developed for this project.
 
 Dashboard Screenshots
