@@ -132,6 +132,7 @@ Dashboard Screenshots
 4. Sales and Profitability
 
 ![Sales and Profitability](./Screenshots/04_%20Sales%20and%20Profitability%20.png)
+
 5. Management Action Plan
 
 ![Management Action Plan](./Screenshots/05_Management%20Action%20Plan.png)
