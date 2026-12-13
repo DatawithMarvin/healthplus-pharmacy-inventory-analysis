@@ -118,9 +118,9 @@ Power BI Report Screenshots
 The following screenshots provide an overview of the analysis and management reports developed for this project.
 
 Report Page| Screenshot
-Management Overview| "View Screenshot" (Screenshots/01-Management-Overview.png)
-Inventory Analysis| "View Screenshot" (Screenshots/02-Inventory-Analysis.png)
-Purchasing Analysis| "View Screenshot" (Screenshots/03-Purchasing-Analysis.png)
+Management Overview| "View Screenshot" (Screenshots/01_ Management Overview.png)
+Inventory Analysis| "View Screenshot" (Screenshots/02_ Inventory Analysis.png)
+Purchasing Analysis| "View Screenshot" (Screenshots/03_ Purchase Analysis.png)
 Sales and Profitability| "View Screenshot" (Screenshots/04-Sales-and-Profitability.png)
 Management Action Plan| "View Screenshot" (Screenshots/05-Management-Action-Plan.png)
 
