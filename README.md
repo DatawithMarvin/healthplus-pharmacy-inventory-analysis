@@ -131,7 +131,7 @@ Dashboard Screenshots
 ![Purchasing Analysis](./Screenshots/03_%20Purchase%20Analysis.png)
 4. Sales and Profitability
 
-![Sales and Profitability](./Screenshots/04_%20Sales%20and%20Profitability%20.png)
+![Sales and Profitability](./Screenshots/04_Sales_and_Profitability.png)
 
 5. Management Action Plan
 
